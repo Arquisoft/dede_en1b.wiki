@@ -19,6 +19,7 @@ We have put up in common the principal aspects of the documentation:
 >     - Privacy
 >     - Usability
 >     - Security
+>
 > 2. Stakeholders
 >     - Development team (us)
 >     - Clients
