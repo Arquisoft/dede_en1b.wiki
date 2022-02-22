@@ -7,7 +7,8 @@
 > * González Méndez, Jesús.
 
 ## Open Issues:
-> * 
+> * [Issue 41](https://github.com/Arquisoft/dede_en1b/issues/41)
+> * [Issue 42](https://github.com/Arquisoft/dede_en1b/issues/42)
 
 ## Review state of tasks:
 These tasks have been completed
@@ -38,3 +39,12 @@ These tasks have been completed
 >> 9: We have to explain why we chose MongoDB but not explaining WHAT is the service. Specify things that we LIKE and DISLIKE.
 
 
+> * Development of the prototype: 
+
+>> Internationalization gets locale. We can also change it through a button. Look for info about database translation.
+
+>> Database product definition: ID, price, description, cathegory? 
+
+>> Shopping Cart and My Orders(Both scrollable, rest of views with pagination). 
+
+>> Learn technologies with small examples. 
