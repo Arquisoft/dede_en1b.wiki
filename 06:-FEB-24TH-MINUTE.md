@@ -1,17 +1,18 @@
-# Participants
+## Participants
 > * Cuesta Martínez, Miguel.
 > * López Hernández, Sebastián.
 > * Alonso Ferreiro, Luis Miguel.
 > * Álvarez Díaz, Daniel.
 > * González Méndez, Jesús.
 
-# Open Isssues
+## Open Isssues
 > - https://github.com/Arquisoft/dede_en1b/issues/43
 > - https://github.com/Arquisoft/dede_en1b/issues/44
-# Review State of tasks:
+
+## Review State of tasks:
 
 
-# Decisions taken
+## Decisions taken
 
 > * Database access:
 > > We are going to use Mongose
