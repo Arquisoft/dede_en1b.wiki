@@ -1,5 +1,3 @@
-# MINUTE: Tuesday, February 15th, 2022.
-
 ## Participants:
 > * Cuesta Martínez, Miguel.
 > * López Hernández, Sebastián.
