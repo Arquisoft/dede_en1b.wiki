@@ -1,5 +1,3 @@
-# MINUTE: Tuesday, February 22nd, 2022.
-
 ## Participants
 > * López Hernández, Sebastián.
 > * Alonso Ferreiro, Luis Miguel.
