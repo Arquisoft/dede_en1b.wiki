@@ -23,15 +23,15 @@ These tasks have been completed
 
 
 ## Decisions Taken:
-> * Task assignment for the basic functionalities:
->> 1: Luis Miguel will work the nav and footer common to the whole app, as well as dealing with address storage in Solid.
+Task assignment for the basic functionalities:
+> 1: Luis Miguel will work the nav and footer common to the whole app, as well as dealing with address storage in Solid.
  
->> 2: Daniel will work the back-end of the shopping cart's product consultation.
+> 2: Daniel will work the back-end of the shopping cart's product consultation.
 
->> 3: Miguel will work on the front-end of the shopping cart.
+> 3: Miguel will work on the front-end of the shopping cart.
 
->> 4: Jesús will work on the checkout and shipping process.
+> 4: Jesús will work on the checkout and shipping process.
 
->> 5: Sebastián will work on the product listing and product details windows.
+> 5: Sebastián will work on the product listing and product details windows.
 
 All the decisions are linked to the member of the team responsible on the GitHub issues
