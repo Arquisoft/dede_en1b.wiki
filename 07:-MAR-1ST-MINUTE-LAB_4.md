@@ -1,10 +1,10 @@
-## Participants:
+## Participants
 > * Alonso Ferreiro, Luis Miguel.
 > * Álvarez Díaz, Daniel.
 > * Cuesta Martínez, Miguel
 
 
-## Open Issues:
+## Open Issues
 > * [Create Nav & Footer Components](https://github.com/Arquisoft/dede_en1b/issues/47)
 > * [Create Shopping Cart view and functionality](https://github.com/Arquisoft/dede_en1b/issues/48)
 > * [Obtain User address from SOLID Pod](https://github.com/Arquisoft/dede_en1b/issues/49)
@@ -12,7 +12,7 @@
 > * [Create Checkout and Shipping Views and Functionality](https://github.com/Arquisoft/dede_en1b/issues/51)
 
 
-## Review state of tasks:
+## Review state of tasks
 These tasks have been completed
 
 > * [Define Database Schema](https://github.com/Arquisoft/dede_en1b/issues/41)
@@ -20,7 +20,7 @@ These tasks have been completed
 > * [Add MongoDB Schema classes to Develop](https://github.com/Arquisoft/dede_en1b/issues/44)
 
 
-## Decisions Taken:
+## Decisions Taken
 Task assignment for the basic functionalities:
 > 1: Luis Miguel will work the nav and footer common to the whole app, as well as dealing with address storage in Solid.
  
