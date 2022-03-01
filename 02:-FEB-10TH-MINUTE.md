@@ -1,19 +1,19 @@
 # MINUTE: Thursday, February 10th, 2022.
 
-## Participants:
+## Participants
 > * Cuesta Martínez, Miguel.
 > * López Hernández, Sebastián.
 > * Alonso Ferreiro, Luis Miguel.
 > * Álvarez Díaz, Daniel.
 > * González Méndez, Jesús.
 
-## Open Issues:
+## Open Issues
 > * None
 
-## Review state of tasks:
+## Review state of tasks
 They're still in the *to be done* state, as we had to take decisions in group.
 
-## Decisions Taken:
+## Decisions Taken
 We have put up in common the principal aspects of the documentation:
 > 1. Quality attributes (in order of priority)
 >     - Privacy
