@@ -8,7 +8,7 @@
 
 
 ## Open Issues
-The oens stated in the last meeting:
+The ones stated in the last meeting:
 > * [Create Nav & Footer Components](https://github.com/Arquisoft/dede_en1b/issues/47)
 > * [Create Shopping Cart view and functionality](https://github.com/Arquisoft/dede_en1b/issues/48)
 > * [Obtain User address from SOLID Pod](https://github.com/Arquisoft/dede_en1b/issues/49)
