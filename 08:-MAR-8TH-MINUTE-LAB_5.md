@@ -2,7 +2,6 @@
 > * Alonso Ferreiro, Luis Miguel.
 > * Álvarez Díaz, Daniel.
 > * Cuesta Martínez, Miguel
-> * Alonso Ferreiro, Luis Miguel.
 > * González Méndez, Jesús.
 > * López Hernández, Sebastián.
 
