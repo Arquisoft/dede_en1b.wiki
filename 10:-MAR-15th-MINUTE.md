@@ -18,6 +18,4 @@
 > * [Investigate about Correos API](https://github.com/Arquisoft/dede_en1b/issues/76)
 > * [Create Shipping price calculation API](https://github.com/Arquisoft/dede_en1b/issues/75)
 > * [Upgrade About Us page](https://github.com/Arquisoft/dede_en1b/issues/74)
-> * []()
-> * []()
 
