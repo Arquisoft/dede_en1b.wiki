@@ -18,4 +18,12 @@
 > * [Investigate about Correos API](https://github.com/Arquisoft/dede_en1b/issues/76)
 > * [Create Shipping price calculation API](https://github.com/Arquisoft/dede_en1b/issues/75)
 > * [Upgrade About Us page](https://github.com/Arquisoft/dede_en1b/issues/74)
+> * [Decide a main selling theme for our app](https://github.com/Arquisoft/dede_en1b/issues/77)
+> * [Choose a deployment platform](https://github.com/Arquisoft/dede_en1b/issues/78)
+> * [Fix shopping cart delete and add functionality](https://github.com/Arquisoft/dede_en1b/issues/79)
+> * [Investigate and fix solid session persistence on all pages](https://github.com/Arquisoft/dede_en1b/issues/80)
+> * [Add Logout by Refresh to FAQ and INRUPT](https://github.com/Arquisoft/dede_en1b/issues/81)
+> * [Add order to db when order is complete](https://github.com/Arquisoft/dede_en1b/issues/82)
+> * [Fix AddToCart functionality](https://github.com/Arquisoft/dede_en1b/issues/83)
+
 
