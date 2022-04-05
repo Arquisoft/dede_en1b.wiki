@@ -18,6 +18,8 @@
 > * https://github.com/Arquisoft/dede_en1b/issues/117
 > * https://github.com/Arquisoft/dede_en1b/issues/118
 > * https://github.com/Arquisoft/dede_en1b/issues/119
+> * https://github.com/Arquisoft/dede_en1b/issues/120
+> * https://github.com/Arquisoft/dede_en1b/issues/121
 
 ## In-progress issues:
 > * https://github.com/Arquisoft/dede_en1b/issues/70
