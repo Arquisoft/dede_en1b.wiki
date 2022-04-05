@@ -1,3 +1,4 @@
+<a name="third-topic"/>
 ## Participants
 > * Alonso Ferreiro, Luis Miguel.
 > * Álvarez Díaz, Daniel.
