@@ -17,4 +17,5 @@ Closed:
 
 
 ## Decisions Taken
-> * None
+> * Unit testing must be done by next week, as well as most of the implementation.
+> * In two weeks time, all testing must be complete.
