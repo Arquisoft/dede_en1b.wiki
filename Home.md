@@ -34,3 +34,5 @@ The list of minutes taken during each meeting is the following:
 [15: APR 19TH MINUTE LAB_11](https://github.com/Arquisoft/dede_en1b/wiki/15:-APR-19TH-MINUTE-LAB_11)
 
 [16: APR 24TH MINUTE](https://github.com/Arquisoft/dede_en1b/wiki/16:-APR-24TH-MINUTE)
+
+https://github.com/Arquisoft/dede_en1b/wiki/17:-APR-26TH-MINUTE_LAB12
